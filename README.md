@@ -1,4 +1,4 @@
-# Plano de Avaliação: Seminário Corporativo em PowerPoint
+# Seminário Corporativo em PowerPoint
 
 * **Modalidade:** Equipes de até 3 integrantes (Trios).
 * **Duração da Apresentação:** 25 minutos por equipe (+ 5 minutos para arguição).
