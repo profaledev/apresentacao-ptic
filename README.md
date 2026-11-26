@@ -1,6 +1,6 @@
 # Seminário Corporativo em PowerPoint
 
-* **Modalidade:** Equipes de até 3 integrantes (Trios).
+* **Modalidade:** Equipes de até 4 integrantes.
 * **Duração da Apresentação:** 25 minutos por equipe (+ 5 minutos para arguição).
 * **Contexto:** Cada trio atuará como uma **consultoria/empresa especialista** no tema sorteado ou escolhido. O objetivo não é apenas expor conceitos acadêmicos, mas conduzir um *pitch* consultivo: apresentar a empresa, diagnosticar uma problemática real de mercado, explicar o conceito técnico e vender uma solução viável.
 
