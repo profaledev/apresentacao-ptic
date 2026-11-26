@@ -48,7 +48,7 @@ A estrutura dos slides deve seguir a lógica de uma reunião de negócios:
 
 | Etapa | Tempo Sugerido | Conteúdo Obrigatório |
 | :--- | :---: | :--- |
-| **1. Abertura e Identidade Corporativa** | 3 min | Nome da empresa fictícia, logotipo, missão, visão e apresentação da expertise da equipe (cargos/especialidades dos 3 sócios). |
+| **1. Abertura e Identidade Corporativa** | 3 min | Nome da empresa fictícia, logotipo, missão, visão e apresentação da expertise da equipe (cargos/especialidades dos 4 sócios). |
 | **2. Explicação Técnica do Tema** | 6 min | Nivelamento conceitual claro e visual sobre o tema, demonstrando domínio técnico da consultoria. |
 | **3. Diagnóstico e Problemática** | 6 min | Apresentação de dados de mercado, dores reais das empresas atuais e os riscos de ignorar o problema. |
 | **4. Venda da Solução (O Produto/Serviço)** | 7 min | Apresentação detalhada da solução proposta pela empresa: como funciona, diferenciais competitivos, etapas de implantação e benefícios. |
